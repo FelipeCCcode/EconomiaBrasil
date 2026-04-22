@@ -38,7 +38,7 @@ if __name__ == "__main__":
     
     # Avaliando quão bem a Internet/CO2 explicam o PIB
     r2 = r2_score(Y, previsoes)
-    print(f"✅ Qualidade do Modelo Estrutural (R²): {r2*100:.2f}% de acurácia em decifrar o PIB!")
+    print(f"Qualidade do Modelo Estrutural (R²): {r2*100:.2f}% de acurácia em decifrar o PIB!")
 
     # 6. O Gráfico Final para o Portfólio!
     plt.figure(figsize=(10, 6))
